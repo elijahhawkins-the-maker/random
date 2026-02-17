@@ -1,0 +1,6 @@
+- list of issues
+- list of wanted features
+- instructions of submitting a pull request
+- project info (funding, sponsors, company info, etc)
+- release notes
+- github repository info (passwords, private info not for github)
